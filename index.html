@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Leander Klein — Multimedia Producer</title>
+  <meta name="description" content="Leander Klein – Multimedia Producer. SaaS-Videos, Motion Graphics, Videoschnitt, Grafikdesign, Social Media und Websites.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <!-- Schrift: Rubik (leicht gerundet). Vor dem Livegang lokal einbinden (DSGVO) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300..700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Punkte-Welle im Hintergrund -->
+  <canvas class="dots" data-dots aria-hidden="true"></canvas>
+
+  <header class="header">
+    <a class="header__name" href="#top">Leander Klein</a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#about" data-nav><span class="kw--draw">About</span></a>
+      <a href="#cases" data-nav><span class="kw--draw">Cases</span></a>
+      <a href="#kontakt" data-nav><span class="kw--draw">Kontakt</span></a>
+    </nav>
+    <a class="header__status" href="#kontakt"><span class="pulse" aria-hidden="true"></span>Offen für Projekte</a>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <img class="avatar reveal" src="assets/img/leander.jpg" alt="Leander Klein" width="320" height="320">
+      <div class="hero__text">
+        <h1 class="hero__title reveal">Ich bringe Marken<br>in <span class="kw kw--draw">Bewegung</span>.</h1>
+        <p class="hero__lead reveal">
+          <span class="kw">SaaS-Videos</span>, <span class="kw">Motion Graphics</span>, Videoschnitt, Grafikdesign
+          und Social Content – und wenn es eine Website braucht, baue ich sie gleich mit.
+        </p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--accent" href="#cases">Cases ansehen</a>
+          <a class="btn btn--ghost" href="#kontakt">Kontakt</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <p class="eyebrow reveal">About</p>
+        <h2 class="section__title reveal">Mit Design<br>groß geworden.</h2>
+        <p class="section__lead reveal">
+          Ich bin Leander, 22 Jahre alt und gelernter <span class="kw">Mediengestalter</span>. Gestaltung begleitet
+          mich, seit ich denken kann: Mein Vater ist Kommunikationsdesigner, meine Mutter ebenfalls Mediengestalterin.
+        </p>
+        <p class="section__lead reveal">
+          Heute arbeite ich als Multimedia Producer. Am meisten Spaß machen mir <span class="kw">Social Media</span>,
+          Webdesign und Design im Allgemeinen. Dazu bin ich durch und durch <span class="kw">technikbegeistert</span>,
+          egal ob Software oder Hardware – deshalb fühle ich mich in der Creative Cloud genauso zu Hause wie beim Vibe Coding.
+        </p>
+      </div>
+
+      <ol class="skills reveal">
+        <li class="skill"><span class="skill__no">01</span><h3>SaaS-Videos</h3><p>Produkt-Animationen, die Features in Sekunden erklären.</p></li>
+        <li class="skill"><span class="skill__no">02</span><h3>Motion Graphics</h3><p>Typo, Interfaces und Marken­elemente in Bewegung.</p></li>
+        <li class="skill"><span class="skill__no">03</span><h3>Videoschnitt</h3><p>Schnitt, Rhythmus, Sound und Farbe – vom Rohmaterial zum Film.</p></li>
+        <li class="skill"><span class="skill__no">04</span><h3>Grafikdesign</h3><p>Key Visuals, Layouts und Assets, die zur Marke passen.</p></li>
+        <li class="skill"><span class="skill__no">05</span><h3>Social Media</h3><p>Grafiken und Content, gemacht für Feed, Story und Reel.</p></li>
+        <li class="skill"><span class="skill__no">06</span><h3>Webdesign &amp; Code</h3><p>Websites und Shops – gestaltet und gebaut, gerne mit KI.</p></li>
+      </ol>
+
+      <div class="tools">
+        <div class="tools__col reveal">
+          <h3 class="tools__title">Creative Cloud</h3>
+          <ul class="chips">
+            <li>After Effects</li><li>Premiere Pro</li><li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>Media Encoder</li>
+          </ul>
+        </div>
+        <div class="tools__col reveal">
+          <h3 class="tools__title">Code</h3>
+          <ul class="chips">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li class="chip--accent">Vibe Coding</li>
+          </ul>
+          <p class="tools__note">Grundkenntnisse – mit KI an meiner Seite</p>
+        </div>
+        <div class="tools__col reveal">
+          <h3 class="tools__title">Systeme &amp; Technik</h3>
+          <ul class="chips">
+            <li>macOS</li><li>Windows</li><li>Shopify</li><li>Office &amp; Co.</li><li>Hardware</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cases -->
+    <section class="section" id="cases">
+      <div class="section__head">
+        <p class="eyebrow reveal">Cases</p>
+        <h2 class="section__title reveal">Ausgewählte Arbeiten</h2>
+        <p class="section__lead reveal">Websites, Motion und Video – und bald mehr aus <span class="kw">Design</span> und <span class="kw">Social</span>.</p>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Cases filtern" data-filters>
+        <button type="button" class="filter is-active" data-filter="alle" aria-pressed="true">Alle</button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter" data-filter="motion" aria-pressed="false">Motion</button>
+        <button type="button" class="filter" data-filter="video" aria-pressed="false">Video</button>
+        <button type="button" class="filter" data-filter="design" aria-pressed="false">Design</button>
+        <button type="button" class="filter" data-filter="social" aria-pressed="false">Social</button>
+      </div>
+
+      <!-- Karten werden aus assets/js/cases.js erzeugt -->
+      <div class="cases" data-cases></div>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="section contact" id="kontakt">
+      <p class="eyebrow reveal">Kontakt</p>
+      <h2 class="contact__title reveal">Lass uns etwas<br><span class="kw kw--draw">bewegen</span>.</h2>
+      <p class="section__lead reveal">Video, Motion, Design oder Web – schreib mir kurz, worum es geht.</p>
+      <div class="contact__mail reveal">
+        <a class="mail" href="mailto:l.klein4@proton.me" data-mail>l.klein4@proton.me</a>
+        <button type="button" class="copy" data-copy aria-live="polite">E-Mail kopieren</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>© <span data-year>2026</span> Leander Klein</span>
+    <nav class="footer__links" aria-label="Rechtliches">
+      <a href="#">Impressum</a>
+      <a href="#">Datenschutz</a>
+    </nav>
+    <a href="#top">Nach oben ↑</a>
+  </footer>
+
+  <!-- Case-Detail -->
+  <dialog class="modal" data-modal aria-labelledby="modal-title">
+    <button type="button" class="modal__close" data-modal-close aria-label="Schließen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__body" data-modal-body></div>
+  </dialog>
+
+  <script src="assets/js/cases.js"></script>
+  <script src="assets/js/dots.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
